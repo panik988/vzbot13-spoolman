@@ -1,0 +1,562 @@
+2026-11-30 00:00:00:INFO:Performing scheduled database backup.
+2026-11-30 00:00:00:INFO:Backing up SQLite database to /root/.local/share/spoolman/backups/spoolman.db.pending
+2026-11-30 00:00:00:INFO:Backup complete.
+2026-11-30 00:00:00:INFO:Database is unchanged since /root/.local/share/spoolman/backups/spoolman.db, keeping the existing backup history.
+2026-11-30 00:12:49:INFO:192.168.1.253:44552 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 00:12:49:INFO:192.168.1.253:44552 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 00:12:49:INFO:192.168.1.253:44552 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 00:12:49:INFO:192.168.1.253:44552 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 00:27:49:INFO:192.168.1.253:38642 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 00:27:49:INFO:192.168.1.253:38642 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 00:27:49:INFO:192.168.1.253:38642 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 00:27:49:INFO:192.168.1.253:38642 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 00:42:49:INFO:192.168.1.253:38184 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 00:42:49:INFO:192.168.1.253:38184 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 00:42:49:INFO:192.168.1.253:38184 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 00:42:49:INFO:192.168.1.253:38184 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 00:44:12:INFO:Syncing external DB.
+2026-11-30 00:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 00:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 00:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 00:57:49:INFO:192.168.1.253:56976 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 00:57:49:INFO:192.168.1.253:56976 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 00:57:49:INFO:192.168.1.253:56976 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 00:57:49:INFO:192.168.1.253:56976 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 01:12:49:INFO:192.168.1.253:60334 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 01:12:49:INFO:192.168.1.253:60334 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 01:12:49:INFO:192.168.1.253:60334 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 01:12:49:INFO:192.168.1.253:60334 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 01:27:49:INFO:192.168.1.253:56750 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 01:27:49:INFO:192.168.1.253:56750 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 01:27:49:INFO:192.168.1.253:56750 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 01:27:49:INFO:192.168.1.253:56750 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 01:42:49:INFO:192.168.1.253:48030 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 01:42:49:INFO:192.168.1.253:48030 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 01:42:49:INFO:192.168.1.253:48030 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 01:42:49:INFO:192.168.1.253:48030 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 01:44:12:INFO:Syncing external DB.
+2026-11-30 01:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 01:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 01:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 01:57:49:INFO:192.168.1.253:51112 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 01:57:49:INFO:192.168.1.253:51112 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 01:57:49:INFO:192.168.1.253:51112 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 01:57:49:INFO:192.168.1.253:51112 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 02:12:49:INFO:192.168.1.253:53762 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 02:12:49:INFO:192.168.1.253:53762 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 02:12:49:INFO:192.168.1.253:53762 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 02:12:49:INFO:192.168.1.253:53762 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 02:27:49:INFO:192.168.1.253:52146 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 02:27:49:INFO:192.168.1.253:52146 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 02:27:49:INFO:192.168.1.253:52146 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 02:27:49:INFO:192.168.1.253:52146 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 02:42:49:INFO:192.168.1.253:35292 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 02:42:49:INFO:192.168.1.253:35292 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 02:42:49:INFO:192.168.1.253:35292 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 02:42:49:INFO:192.168.1.253:35292 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 02:44:12:INFO:Syncing external DB.
+2026-11-30 02:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 02:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 02:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 02:57:49:INFO:192.168.1.253:59128 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 02:57:49:INFO:192.168.1.253:59128 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 02:57:49:INFO:192.168.1.253:59128 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 02:57:49:INFO:192.168.1.253:59128 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 03:12:49:INFO:192.168.1.253:51040 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 03:12:49:INFO:192.168.1.253:51040 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 03:12:49:INFO:192.168.1.253:51040 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 03:12:49:INFO:192.168.1.253:51040 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 03:27:49:INFO:192.168.1.253:47634 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 03:27:49:INFO:192.168.1.253:47634 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 03:27:49:INFO:192.168.1.253:47634 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 03:27:49:INFO:192.168.1.253:47634 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 03:42:49:INFO:192.168.1.253:50776 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 03:42:49:INFO:192.168.1.253:50776 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 03:42:49:INFO:192.168.1.253:50776 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 03:42:49:INFO:192.168.1.253:50776 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 03:44:12:INFO:Syncing external DB.
+2026-11-30 03:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 03:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 03:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 03:57:49:INFO:192.168.1.253:60260 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 03:57:49:INFO:192.168.1.253:60260 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 03:57:49:INFO:192.168.1.253:60260 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 03:57:49:INFO:192.168.1.253:60260 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 04:12:49:INFO:192.168.1.253:54702 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 04:12:49:INFO:192.168.1.253:54702 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 04:12:49:INFO:192.168.1.253:54702 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 04:12:49:INFO:192.168.1.253:54702 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 04:27:49:INFO:192.168.1.253:39386 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 04:27:49:INFO:192.168.1.253:39386 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 04:27:49:INFO:192.168.1.253:39386 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 04:27:49:INFO:192.168.1.253:39386 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 04:42:49:INFO:192.168.1.253:47978 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 04:42:49:INFO:192.168.1.253:47978 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 04:42:49:INFO:192.168.1.253:47978 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 04:42:49:INFO:192.168.1.253:47978 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 04:44:12:INFO:Syncing external DB.
+2026-11-30 04:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 04:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 04:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 04:57:49:INFO:192.168.1.253:46888 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 04:57:49:INFO:192.168.1.253:46888 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 04:57:49:INFO:192.168.1.253:46888 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 04:57:49:INFO:192.168.1.253:46888 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 05:12:49:INFO:192.168.1.253:56198 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 05:12:49:INFO:192.168.1.253:56198 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 05:12:49:INFO:192.168.1.253:56198 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 05:12:49:INFO:192.168.1.253:56198 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 05:27:49:INFO:192.168.1.253:59338 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 05:27:49:INFO:192.168.1.253:59338 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 05:27:49:INFO:192.168.1.253:59338 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 05:27:49:INFO:192.168.1.253:59338 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 05:42:49:INFO:192.168.1.253:39034 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 05:42:49:INFO:192.168.1.253:39034 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 05:42:49:INFO:192.168.1.253:39034 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 05:42:49:INFO:192.168.1.253:39034 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 05:44:12:INFO:Syncing external DB.
+2026-11-30 05:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 05:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 05:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 05:57:49:INFO:192.168.1.253:45466 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 05:57:49:INFO:192.168.1.253:45466 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 05:57:49:INFO:192.168.1.253:45466 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 05:57:49:INFO:192.168.1.253:45466 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 06:12:49:INFO:192.168.1.253:41570 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 06:12:49:INFO:192.168.1.253:41570 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 06:12:49:INFO:192.168.1.253:41570 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 06:12:49:INFO:192.168.1.253:41570 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 06:27:49:INFO:192.168.1.253:37190 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 06:27:49:INFO:192.168.1.253:37190 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 06:27:49:INFO:192.168.1.253:37190 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 06:27:49:INFO:192.168.1.253:37190 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 06:42:49:INFO:192.168.1.253:53434 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 06:42:49:INFO:192.168.1.253:53434 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 06:42:49:INFO:192.168.1.253:53434 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 06:42:49:INFO:192.168.1.253:53434 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 06:44:12:INFO:Syncing external DB.
+2026-11-30 06:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 06:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 06:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 06:57:49:INFO:192.168.1.253:58968 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 06:57:49:INFO:192.168.1.253:58968 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 06:57:49:INFO:192.168.1.253:58968 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 06:57:49:INFO:192.168.1.253:58968 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 07:12:49:INFO:192.168.1.253:33328 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 07:12:49:INFO:192.168.1.253:33328 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 07:12:49:INFO:192.168.1.253:33328 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 07:12:49:INFO:192.168.1.253:33328 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 07:27:49:INFO:192.168.1.253:53402 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 07:27:49:INFO:192.168.1.253:53402 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 07:27:49:INFO:192.168.1.253:53402 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 07:27:49:INFO:192.168.1.253:53402 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 07:42:49:INFO:192.168.1.253:58568 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 07:42:49:INFO:192.168.1.253:58568 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 07:42:49:INFO:192.168.1.253:58568 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 07:42:49:INFO:192.168.1.253:58568 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 07:44:12:INFO:Syncing external DB.
+2026-11-30 07:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 07:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 07:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 07:57:49:INFO:192.168.1.253:36846 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 07:57:49:INFO:192.168.1.253:36846 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 07:57:49:INFO:192.168.1.253:36846 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 07:57:49:INFO:192.168.1.253:36846 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 08:12:49:INFO:192.168.1.253:59498 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 08:12:49:INFO:192.168.1.253:59498 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 08:12:49:INFO:192.168.1.253:59498 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 08:12:49:INFO:192.168.1.253:59498 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 08:27:49:INFO:192.168.1.253:49166 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 08:27:49:INFO:192.168.1.253:49166 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 08:27:49:INFO:192.168.1.253:49166 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 08:27:49:INFO:192.168.1.253:49166 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 08:42:49:INFO:192.168.1.253:49988 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 08:42:49:INFO:192.168.1.253:49988 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 08:42:49:INFO:192.168.1.253:49988 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 08:42:49:INFO:192.168.1.253:49988 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 08:44:12:INFO:Syncing external DB.
+2026-11-30 08:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 08:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 08:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 08:57:49:INFO:192.168.1.253:32960 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 08:57:49:INFO:192.168.1.253:32960 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 08:57:49:INFO:192.168.1.253:32960 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 08:57:49:INFO:192.168.1.253:32960 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 09:12:49:INFO:192.168.1.253:43880 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 09:12:49:INFO:192.168.1.253:43880 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 09:12:49:INFO:192.168.1.253:43880 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 09:12:49:INFO:192.168.1.253:43880 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 09:27:49:INFO:192.168.1.253:33524 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 09:27:49:INFO:192.168.1.253:33524 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 09:27:49:INFO:192.168.1.253:33524 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 09:27:49:INFO:192.168.1.253:33524 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 09:42:49:INFO:192.168.1.253:56194 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 09:42:49:INFO:192.168.1.253:56194 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 09:42:49:INFO:192.168.1.253:56194 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 09:42:49:INFO:192.168.1.253:56194 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 09:44:12:INFO:Syncing external DB.
+2026-11-30 09:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 09:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 09:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 09:57:49:INFO:192.168.1.253:35480 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 09:57:49:INFO:192.168.1.253:35480 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 09:57:49:INFO:192.168.1.253:35480 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 09:57:49:INFO:192.168.1.253:35480 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 10:00:33:INFO:127.0.0.1:43988 - "GET / HTTP/1.1" 200
+2026-11-30 10:12:49:INFO:192.168.1.253:56176 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 10:12:49:INFO:192.168.1.253:56176 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 10:12:49:INFO:192.168.1.253:56176 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 10:12:49:INFO:192.168.1.253:56176 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 10:27:49:INFO:192.168.1.253:49168 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 10:27:49:INFO:192.168.1.253:49168 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 10:27:49:INFO:192.168.1.253:49168 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 10:27:49:INFO:192.168.1.253:49168 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 10:42:49:INFO:192.168.1.253:37728 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 10:42:49:INFO:192.168.1.253:37728 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 10:42:49:INFO:192.168.1.253:37728 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 10:42:49:INFO:192.168.1.253:37728 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 10:44:12:INFO:Syncing external DB.
+2026-11-30 10:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 10:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 10:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 10:44:12:INFO:HTTP Request: GET https://api.github.com/repos/Donkie/Spoolman/releases/latest "HTTP/1.1 200 OK"
+2026-11-30 10:57:49:INFO:192.168.1.253:42776 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 10:57:49:INFO:192.168.1.253:42776 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 10:57:49:INFO:192.168.1.253:42776 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 10:57:49:INFO:192.168.1.253:42776 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 11:12:49:INFO:192.168.1.253:56774 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 11:12:49:INFO:192.168.1.253:56774 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 11:12:49:INFO:192.168.1.253:56774 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 11:12:49:INFO:192.168.1.253:56774 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 11:27:49:INFO:192.168.1.253:47928 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 11:27:49:INFO:192.168.1.253:47928 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 11:27:49:INFO:192.168.1.253:47928 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 11:27:49:INFO:192.168.1.253:47928 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 11:42:49:INFO:192.168.1.253:41018 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 11:42:49:INFO:192.168.1.253:41018 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 11:42:49:INFO:192.168.1.253:41018 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 11:42:49:INFO:192.168.1.253:41018 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 11:44:12:INFO:Syncing external DB.
+2026-11-30 11:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 11:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 11:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 11:57:49:INFO:192.168.1.253:46740 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 11:57:49:INFO:192.168.1.253:46740 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 11:57:49:INFO:192.168.1.253:46740 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 11:57:49:INFO:192.168.1.253:46740 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:12:49:INFO:192.168.1.253:37368 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:12:49:INFO:192.168.1.253:37368 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:12:49:INFO:192.168.1.253:37368 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:12:49:INFO:192.168.1.253:37368 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:27:49:INFO:192.168.1.253:49434 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:27:49:INFO:192.168.1.253:49434 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:27:49:INFO:192.168.1.253:49434 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:27:49:INFO:192.168.1.253:49434 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:37:59:INFO:192.168.1.253:51096 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:37:59:INFO:192.168.1.253:51096 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:37:59:INFO:192.168.1.253:51096 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:37:59:INFO:192.168.1.253:51096 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 12:37:59:INFO:192.168.1.253:51096 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:38:02:INFO:192.168.1.253:51096 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:38:02:INFO:192.168.1.253:51096 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:38:02:INFO:192.168.1.253:51096 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:38:02:INFO:192.168.1.253:51096 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 12:38:02:INFO:192.168.1.253:51096 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:38:12:INFO:192.168.1.253:60990 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:38:12:INFO:192.168.1.253:60990 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:38:12:INFO:192.168.1.253:60990 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:38:12:INFO:192.168.1.253:60990 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 12:38:12:INFO:192.168.1.253:60990 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 12:44:12:INFO:Syncing external DB.
+2026-11-30 12:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 12:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 12:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 12:53:11:INFO:192.168.1.253:59588 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 12:53:11:INFO:192.168.1.253:59588 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 12:53:11:INFO:192.168.1.253:59588 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 12:53:11:INFO:192.168.1.253:59588 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 12:53:11:INFO:192.168.1.253:59588 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 13:08:11:INFO:192.168.1.253:48404 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 13:08:11:INFO:192.168.1.253:48404 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 13:08:11:INFO:192.168.1.253:48404 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 13:08:11:INFO:192.168.1.253:48404 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 13:08:11:INFO:192.168.1.253:48404 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 13:23:11:INFO:192.168.1.253:57948 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 13:23:11:INFO:192.168.1.253:57948 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 13:23:11:INFO:192.168.1.253:57948 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 13:23:11:INFO:192.168.1.253:57948 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 13:23:11:INFO:192.168.1.253:57948 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 13:38:11:INFO:192.168.1.253:46504 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 13:38:11:INFO:192.168.1.253:46504 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 13:38:11:INFO:192.168.1.253:46504 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 13:38:11:INFO:192.168.1.253:46504 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 13:38:11:INFO:192.168.1.253:46504 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 13:44:12:INFO:Syncing external DB.
+2026-11-30 13:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 13:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 13:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 13:53:11:INFO:192.168.1.253:44358 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 13:53:11:INFO:192.168.1.253:44358 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 13:53:11:INFO:192.168.1.253:44358 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 13:53:11:INFO:192.168.1.253:44358 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 13:53:11:INFO:192.168.1.253:44358 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 14:08:11:INFO:192.168.1.253:39786 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 14:08:11:INFO:192.168.1.253:39786 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 14:08:11:INFO:192.168.1.253:39786 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 14:08:11:INFO:192.168.1.253:39786 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 14:08:11:INFO:192.168.1.253:39786 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 14:23:11:INFO:192.168.1.253:43068 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 14:23:11:INFO:192.168.1.253:43068 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 14:23:11:INFO:192.168.1.253:43068 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 14:23:11:INFO:192.168.1.253:43068 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 14:23:11:INFO:192.168.1.253:43068 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 14:38:11:INFO:192.168.1.253:45414 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 14:38:11:INFO:192.168.1.253:45414 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 14:38:11:INFO:192.168.1.253:45414 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 14:38:11:INFO:192.168.1.253:45414 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 14:38:11:INFO:192.168.1.253:45414 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 14:44:12:INFO:Syncing external DB.
+2026-11-30 14:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 14:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 14:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 14:45:25:INFO:192.168.1.101:60048 - "GET /api/v1/health HTTP/1.1" 200
+2026-11-30 14:45:25:INFO:192.168.1.101:60040 - "GET /api/v1/info HTTP/1.1" 200
+2026-11-30 14:45:25:INFO:192.168.1.101:60050 - "GET /api/v1/vendor HTTP/1.1" 200
+2026-11-30 14:45:25:INFO:192.168.1.101:60054 - "GET /api/v1/spool HTTP/1.1" 200
+2026-11-30 14:53:11:INFO:192.168.1.253:37286 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 14:53:11:INFO:192.168.1.253:37286 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 14:53:11:INFO:192.168.1.253:37286 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 14:53:11:INFO:192.168.1.253:37286 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 14:53:11:INFO:192.168.1.253:37286 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 15:08:11:INFO:192.168.1.253:59082 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 15:08:11:INFO:192.168.1.253:59082 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 15:08:11:INFO:192.168.1.253:59082 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 15:08:11:INFO:192.168.1.253:59082 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 15:08:11:INFO:192.168.1.253:59082 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 15:23:11:INFO:192.168.1.253:39862 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 15:23:11:INFO:192.168.1.253:39862 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 15:23:11:INFO:192.168.1.253:39862 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 15:23:11:INFO:192.168.1.253:39862 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 15:23:11:INFO:192.168.1.253:39862 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 15:38:11:INFO:192.168.1.253:36990 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 15:38:11:INFO:192.168.1.253:36990 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 15:38:11:INFO:192.168.1.253:36990 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 15:38:11:INFO:192.168.1.253:36990 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 15:38:11:INFO:192.168.1.253:36990 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 15:44:12:INFO:Syncing external DB.
+2026-11-30 15:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 15:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 15:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 15:53:11:INFO:192.168.1.253:53576 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 15:53:11:INFO:192.168.1.253:53576 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 15:53:11:INFO:192.168.1.253:53576 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 15:53:11:INFO:192.168.1.253:53576 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 15:53:11:INFO:192.168.1.253:53576 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 16:08:11:INFO:192.168.1.253:51604 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 16:08:11:INFO:192.168.1.253:51604 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 16:08:11:INFO:192.168.1.253:51604 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 16:08:11:INFO:192.168.1.253:51604 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 16:08:11:INFO:192.168.1.253:51604 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 16:23:11:INFO:192.168.1.253:57590 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 16:23:11:INFO:192.168.1.253:57590 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 16:23:11:INFO:192.168.1.253:57590 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 16:23:11:INFO:192.168.1.253:57590 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 16:23:11:INFO:192.168.1.253:57590 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 16:38:11:INFO:192.168.1.253:47900 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 16:38:11:INFO:192.168.1.253:47900 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 16:38:11:INFO:192.168.1.253:47900 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 16:38:11:INFO:192.168.1.253:47900 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 16:38:11:INFO:192.168.1.253:47900 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 16:44:12:INFO:Syncing external DB.
+2026-11-30 16:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 16:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 16:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 16:53:11:INFO:192.168.1.253:50998 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 16:53:11:INFO:192.168.1.253:50998 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 16:53:11:INFO:192.168.1.253:50998 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 16:53:11:INFO:192.168.1.253:50998 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 16:53:11:INFO:192.168.1.253:50998 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 17:08:11:INFO:192.168.1.253:40104 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 17:08:11:INFO:192.168.1.253:40104 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 17:08:11:INFO:192.168.1.253:40104 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 17:08:11:INFO:192.168.1.253:40104 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 17:08:11:INFO:192.168.1.253:40104 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 17:23:11:INFO:192.168.1.253:47052 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 17:23:11:INFO:192.168.1.253:47052 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 17:23:11:INFO:192.168.1.253:47052 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 17:23:11:INFO:192.168.1.253:47052 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 17:23:11:INFO:192.168.1.253:47052 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 17:38:11:INFO:192.168.1.253:50320 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 17:38:11:INFO:192.168.1.253:50320 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 17:38:11:INFO:192.168.1.253:50320 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 17:38:11:INFO:192.168.1.253:50320 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 17:38:11:INFO:192.168.1.253:50320 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 17:44:12:INFO:Syncing external DB.
+2026-11-30 17:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 17:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 17:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 17:53:11:INFO:192.168.1.253:36662 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 17:53:11:INFO:192.168.1.253:36662 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 17:53:11:INFO:192.168.1.253:36662 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 17:53:11:INFO:192.168.1.253:36662 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 17:53:11:INFO:192.168.1.253:36662 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 18:08:11:INFO:192.168.1.253:56640 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 18:08:11:INFO:192.168.1.253:56640 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 18:08:11:INFO:192.168.1.253:56640 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 18:08:11:INFO:192.168.1.253:56640 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 18:08:11:INFO:192.168.1.253:56640 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 18:23:11:INFO:192.168.1.253:36282 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 18:23:11:INFO:192.168.1.253:36282 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 18:23:11:INFO:192.168.1.253:36282 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 18:23:11:INFO:192.168.1.253:36282 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 18:23:11:INFO:192.168.1.253:36282 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 18:38:11:INFO:192.168.1.253:53290 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 18:38:11:INFO:192.168.1.253:53290 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 18:38:11:INFO:192.168.1.253:53290 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 18:38:11:INFO:192.168.1.253:53290 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 18:38:11:INFO:192.168.1.253:53290 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 18:44:12:INFO:Syncing external DB.
+2026-11-30 18:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 18:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 18:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 18:53:11:INFO:192.168.1.253:58592 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 18:53:11:INFO:192.168.1.253:58592 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 18:53:11:INFO:192.168.1.253:58592 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 18:53:11:INFO:192.168.1.253:58592 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 18:53:11:INFO:192.168.1.253:58592 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 19:08:11:INFO:192.168.1.253:33312 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 19:08:11:INFO:192.168.1.253:33312 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 19:08:11:INFO:192.168.1.253:33312 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 19:08:11:INFO:192.168.1.253:33312 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 19:08:11:INFO:192.168.1.253:33312 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 19:23:11:INFO:192.168.1.253:50832 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 19:23:11:INFO:192.168.1.253:50832 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 19:23:11:INFO:192.168.1.253:50832 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 19:23:11:INFO:192.168.1.253:50832 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 19:23:11:INFO:192.168.1.253:50832 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 19:38:11:INFO:192.168.1.253:55892 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 19:38:11:INFO:192.168.1.253:55892 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 19:38:11:INFO:192.168.1.253:55892 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 19:38:11:INFO:192.168.1.253:55892 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 19:38:11:INFO:192.168.1.253:55892 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 19:44:12:INFO:Syncing external DB.
+2026-11-30 19:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 19:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 19:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 19:53:11:INFO:192.168.1.253:53882 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 19:53:11:INFO:192.168.1.253:53882 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 19:53:11:INFO:192.168.1.253:53882 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 19:53:11:INFO:192.168.1.253:53882 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 19:53:11:INFO:192.168.1.253:53882 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:08:11:INFO:192.168.1.253:40138 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:08:11:INFO:192.168.1.253:40138 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:08:11:INFO:192.168.1.253:40138 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:08:11:INFO:192.168.1.253:40138 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:08:11:INFO:192.168.1.253:40138 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:23:11:INFO:192.168.1.253:56986 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:23:11:INFO:192.168.1.253:56986 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:23:11:INFO:192.168.1.253:56986 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:23:11:INFO:192.168.1.253:56986 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:23:11:INFO:192.168.1.253:56986 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:38:11:INFO:192.168.1.253:45734 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:38:11:INFO:192.168.1.253:45734 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:38:11:INFO:192.168.1.253:45734 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:38:11:INFO:192.168.1.253:45734 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:38:11:INFO:192.168.1.253:45734 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:41:07:INFO:192.168.1.253:44770 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:41:07:INFO:192.168.1.253:44770 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:41:07:INFO:192.168.1.253:44770 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:41:07:INFO:192.168.1.253:44770 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:41:07:INFO:192.168.1.253:44770 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:41:17:INFO:192.168.1.253:47406 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:41:17:INFO:192.168.1.253:47406 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:41:17:INFO:192.168.1.253:47406 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:41:17:INFO:192.168.1.253:47406 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:41:17:INFO:192.168.1.253:47406 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:41:27:INFO:192.168.1.253:57580 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:41:27:INFO:192.168.1.253:57580 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:41:27:INFO:192.168.1.253:57580 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:41:27:INFO:192.168.1.253:57580 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:41:27:INFO:192.168.1.253:57580 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 20:44:12:INFO:Syncing external DB.
+2026-11-30 20:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 20:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 20:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 20:56:26:INFO:192.168.1.253:53364 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 20:56:26:INFO:192.168.1.253:53364 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 20:56:26:INFO:192.168.1.253:53364 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 20:56:26:INFO:192.168.1.253:53364 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 20:56:26:INFO:192.168.1.253:53364 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 21:11:26:INFO:192.168.1.253:53792 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 21:11:26:INFO:192.168.1.253:53792 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 21:11:26:INFO:192.168.1.253:53792 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 21:11:26:INFO:192.168.1.253:53792 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 21:11:26:INFO:192.168.1.253:53792 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 21:26:26:INFO:192.168.1.253:54934 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 21:26:26:INFO:192.168.1.253:54934 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 21:26:26:INFO:192.168.1.253:54934 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 21:26:26:INFO:192.168.1.253:54934 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 21:26:26:INFO:192.168.1.253:54934 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 21:41:26:INFO:192.168.1.253:54274 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 21:41:26:INFO:192.168.1.253:54274 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 21:41:26:INFO:192.168.1.253:54274 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 21:41:26:INFO:192.168.1.253:54274 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 21:41:26:INFO:192.168.1.253:54274 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 21:44:12:INFO:Syncing external DB.
+2026-11-30 21:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 21:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 21:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 21:56:26:INFO:192.168.1.253:42608 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 21:56:26:INFO:192.168.1.253:42608 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 21:56:26:INFO:192.168.1.253:42608 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 21:56:26:INFO:192.168.1.253:42608 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 21:56:26:INFO:192.168.1.253:42608 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 22:11:26:INFO:192.168.1.253:51238 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 22:11:26:INFO:192.168.1.253:51238 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 22:11:26:INFO:192.168.1.253:51238 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 22:11:26:INFO:192.168.1.253:51238 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 22:11:26:INFO:192.168.1.253:51238 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 22:26:26:INFO:192.168.1.253:35368 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 22:26:26:INFO:192.168.1.253:35368 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 22:26:26:INFO:192.168.1.253:35368 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 22:26:26:INFO:192.168.1.253:35368 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 22:26:26:INFO:192.168.1.253:35368 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 22:41:26:INFO:192.168.1.253:58870 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 22:41:26:INFO:192.168.1.253:58870 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 22:41:26:INFO:192.168.1.253:58870 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 22:41:26:INFO:192.168.1.253:58870 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 22:41:26:INFO:192.168.1.253:58870 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 22:44:12:INFO:Syncing external DB.
+2026-11-30 22:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 22:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 22:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 22:44:12:INFO:HTTP Request: GET https://api.github.com/repos/Donkie/Spoolman/releases/latest "HTTP/1.1 200 OK"
+2026-11-30 22:56:26:INFO:192.168.1.253:34684 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 22:56:26:INFO:192.168.1.253:34684 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 22:56:26:INFO:192.168.1.253:34684 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 22:56:26:INFO:192.168.1.253:34684 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 22:56:26:INFO:192.168.1.253:34684 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 23:11:26:INFO:192.168.1.253:42792 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 23:11:26:INFO:192.168.1.253:42792 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 23:11:26:INFO:192.168.1.253:42792 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 23:11:26:INFO:192.168.1.253:42792 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 23:11:26:INFO:192.168.1.253:42792 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 23:26:26:INFO:192.168.1.253:46454 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 23:26:26:INFO:192.168.1.253:46454 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 23:26:26:INFO:192.168.1.253:46454 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 23:26:26:INFO:192.168.1.253:46454 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 23:26:26:INFO:192.168.1.253:46454 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 23:41:26:INFO:192.168.1.253:46298 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 23:41:26:INFO:192.168.1.253:46298 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 23:41:26:INFO:192.168.1.253:46298 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 23:41:26:INFO:192.168.1.253:46298 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 23:41:26:INFO:192.168.1.253:46298 - "GET /api/v1/location HTTP/1.1" 200
+2026-11-30 23:44:12:INFO:Syncing external DB.
+2026-11-30 23:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/filaments.json "HTTP/1.1 200 OK"
+2026-11-30 23:44:12:INFO:HTTP Request: GET https://donkie.github.io/SpoolmanDB/materials.json "HTTP/1.1 200 OK"
+2026-11-30 23:44:12:INFO:External DB synced. Filaments: 10058, Materials: 34
+2026-11-30 23:56:26:INFO:192.168.1.253:57254 - "GET /api/v1/spool?allow_archived=False HTTP/1.1" 200
+2026-11-30 23:56:26:INFO:192.168.1.253:57254 - "GET /api/v1/filament HTTP/1.1" 200
+2026-11-30 23:56:26:INFO:192.168.1.253:57254 - "GET /api/v1/field/spool HTTP/1.1" 200
+2026-11-30 23:56:26:INFO:192.168.1.253:57254 - "GET /api/v1/setting/locations HTTP/1.1" 200
+2026-11-30 23:56:26:INFO:192.168.1.253:57254 - "GET /api/v1/location HTTP/1.1" 200
